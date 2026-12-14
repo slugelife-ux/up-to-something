@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><title>he's up to something</title>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:#f5f5f0;font-family:ui-monospace,Menlo,monospace;color:#111;text-align:center}
+.wrap{max-width:520px;margin:0 auto;padding:28px 20px 60px}
+img{width:100%;border:3px solid #111;display:block}
+h1{font-size:26px;margin:22px 0 6px;letter-spacing:-.5px}
+p{font-size:15px;line-height:1.5;color:#333}
+a.btn{display:block;margin-top:22px;padding:14px;background:#111;color:#f5f5f0;text-decoration:none;font-weight:700}
+small{display:block;margin-top:26px;color:#666;font-size:12px;word-break:break-all}
+</style>
+<div class=wrap>
+<img src=baboon.jpg alt="he's up to something">
+<h1>he's up to something</h1>
+<p>he knows what you did.<br>real baboon. real smirk. no roadmap.</p>
+<a class=btn href="https://www.ponsfamily.com/launchpad" id=link>buy on pons</a>
+<small id=ca>contract: launching</small>
+</div>
+<script>
+fetch('/ca.txt').then(r=>r.text()).then(t=>{if(t.trim()){document.getElementById('ca').textContent='contract: '+t.trim()}}).catch(()=>{})
+</script>
